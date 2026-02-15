@@ -1,0 +1,117 @@
+.cambridge-pathway {
+  background: white;
+  position: relative;
+  overflow: visible;
+}
+
+.pathway-timeline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.pathway-card {
+  flex: 1;
+  background: white;
+  border-radius: 20px;
+  padding: 2.5rem 2rem;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  position: relative;
+  border: 3px solid var(--card-color);
+}
+
+.pathway-card:hover {
+  transform: translateY(-15px);
+  box-shadow: var(--shadow-lg);
+}
+
+.pathway-number {
+  position: absolute;
+  top: -15px;
+  left: 2rem;
+  width: 50px;
+  height: 50px;
+  background: var(--card-color);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+  font-family: 'Playfair Display', serif;
+}
+
+.pathway-card h3 {
+  font-size: 1.5rem;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+}
+
+.pathway-age {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--card-color);
+  margin-bottom: 0.75rem;
+}
+
+.pathway-subjects {
+  font-size: 0.95rem;
+  color: var(--text-light);
+  min-height: 60px;
+  margin-bottom: 1.5rem;
+}
+
+.btn-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--card-color);
+  font-weight: 600;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+  padding: 0;
+}
+
+.btn-link:hover {
+  gap: 0.75rem;
+}
+
+.pathway-arrow {
+  font-size: 2rem;
+  color: var(--secondary-color);
+  flex-shrink: 0;
+}
+
+@media (max-width: 1200px) {
+  .pathway-timeline {
+    flex-wrap: wrap;
+  }
+
+  .pathway-card {
+    flex-basis: calc(50% - 0.5rem);
+  }
+
+  .pathway-arrow {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .pathway-timeline {
+    flex-direction: column;
+  }
+
+  .pathway-card {
+    width: 100%;
+  }
+
+  .pathway-subjects {
+    min-height: auto;
+  }
+}
